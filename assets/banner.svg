@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" width="100%" role="img" aria-label="DVRGA">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#1c0404"/>
+      <stop offset="55%" stop-color="#0a0a0b"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a0d0d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c1121f" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7a0d0d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4efef"/>
+      <stop offset="60%" stop-color="#d9d2d2"/>
+      <stop offset="100%" stop-color="#9e9595"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="1 0 0 0 0  0 0.05 0 0 0  0 0 0.05 0 0  0 0 0 0.55 0" result="r"/>
+      <feMerge>
+        <feMergeNode in="r"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <defs>
+    <g id="rose">
+      <ellipse cx="22.0" cy="8.5" rx="7.2" ry="5.6" transform="rotate(0 22.0 8.5)" fill="#8b0000"/>
+      <ellipse cx="31.5" cy="12.5" rx="7.2" ry="5.6" transform="rotate(45 31.5 12.5)" fill="#6b0a0a"/>
+      <ellipse cx="35.5" cy="22.0" rx="7.2" ry="5.6" transform="rotate(90 35.5 22.0)" fill="#8b0000"/>
+      <ellipse cx="31.5" cy="31.5" rx="7.2" ry="5.6" transform="rotate(135 31.5 31.5)" fill="#6b0a0a"/>
+      <ellipse cx="22.0" cy="35.5" rx="7.2" ry="5.6" transform="rotate(180 22.0 35.5)" fill="#8b0000"/>
+      <ellipse cx="12.5" cy="31.5" rx="7.2" ry="5.6" transform="rotate(225 12.5 31.5)" fill="#6b0a0a"/>
+      <ellipse cx="8.5" cy="22.0" rx="7.2" ry="5.6" transform="rotate(270 8.5 22.0)" fill="#8b0000"/>
+      <ellipse cx="12.5" cy="12.5" rx="7.2" ry="5.6" transform="rotate(315 12.5 12.5)" fill="#6b0a0a"/>
+      <ellipse cx="24.5" cy="14.2" rx="5.4" ry="4.2" transform="rotate(18 24.5 14.2)" fill="#c1121f"/>
+      <ellipse cx="30.2" cy="22.0" rx="5.4" ry="4.2" transform="rotate(90 30.2 22.0)" fill="#a31313"/>
+      <ellipse cx="24.5" cy="29.8" rx="5.4" ry="4.2" transform="rotate(162 24.5 29.8)" fill="#c1121f"/>
+      <ellipse cx="15.4" cy="26.8" rx="5.4" ry="4.2" transform="rotate(234 15.4 26.8)" fill="#a31313"/>
+      <ellipse cx="15.4" cy="17.2" rx="5.4" ry="4.2" transform="rotate(306 15.4 17.2)" fill="#c1121f"/>
+      <ellipse cx="24.7" cy="18.8" rx="3.2" ry="2.6" transform="rotate(40 24.7 18.8)" fill="#d92b3a"/>
+      <ellipse cx="25.2" cy="24.7" rx="3.2" ry="2.6" transform="rotate(130 25.2 24.7)" fill="#d92b3a"/>
+      <ellipse cx="19.3" cy="25.2" rx="3.2" ry="2.6" transform="rotate(220 19.3 25.2)" fill="#d92b3a"/>
+      <ellipse cx="18.8" cy="19.3" rx="3.2" ry="2.6" transform="rotate(310 18.8 19.3)" fill="#d92b3a"/>
+      <circle cx="22" cy="22" r="3.4" fill="#3a0505"/>
+      <path d="M22 19.2c2.2 0 3.6 1.6 3.6 3.4 0 1.9-1.5 3.1-3.2 3.1-1.2 0-2-.7-2-1.7 0-.8.5-1.4 1.3-1.4" fill="none" stroke="#e8646e" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  <rect x="12" y="12" width="976" height="276" fill="none" stroke="#6b0a0a" stroke-width="1"/>
+  <rect x="20" y="20" width="960" height="260" fill="none" stroke="#2a0505" stroke-width="1"/>
+
+  <!-- corner roses -->
+  <use href="#rose" xlink:href="#rose" x="28" y="26" width="44" height="44"/>
+  <use href="#rose" xlink:href="#rose" x="928" y="26" width="44" height="44"/>
+  <use href="#rose" xlink:href="#rose" x="28" y="228" width="44" height="44"/>
+  <use href="#rose" xlink:href="#rose" x="928" y="228" width="44" height="44"/>
+
+  <text x="500" y="142" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif"
+        font-size="104" letter-spacing="30" fill="url(#ink)" filter="url(#glow)">DVRGA</text>
+
+  <line x1="150" y1="176" x2="850" y2="176" stroke="url(#rule)" stroke-width="1.2"/>
+
+  <text x="500" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="17" letter-spacing="4" fill="#c9bfbf">a personal AI agent that works for one person : samael</text>
+
+  <text x="500" y="252" text-anchor="middle" font-family="'Segoe UI Symbol', 'Noto Sans Symbols', serif"
+        font-size="20" fill="#8b0000">✠ &#160;&#183;&#160; ✦ &#160;&#183;&#160; ✠</text>
+</svg>
